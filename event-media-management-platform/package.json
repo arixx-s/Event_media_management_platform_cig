@@ -1,0 +1,23 @@
+{
+  "name": "event-media-management-platform",
+  "version": "1.0.0",
+  "description": "Full-stack event and media management platform for clubs, photographers, and members.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "seed": "node scripts/reset-demo-data.js"
+  },
+  "keywords": [
+    "events",
+    "media",
+    "gallery",
+    "club",
+    "ai-search"
+  ],
+  "author": "Student Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

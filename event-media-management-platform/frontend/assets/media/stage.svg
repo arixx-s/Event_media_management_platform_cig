@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Cultural night stage event photo">
+  <rect width="900" height="620" fill="#1f2430"/>
+  <path d="M120 0h80L80 420H0z" fill="#b75c4a" opacity=".75"/>
+  <path d="M700 0h80l160 420H820z" fill="#d9a441" opacity=".75"/>
+  <path d="M370 0h70L310 420H200z" fill="#6f5e9c" opacity=".8"/>
+  <rect x="90" y="410" width="720" height="110" rx="16" fill="#313947"/>
+  <rect x="0" y="520" width="900" height="100" fill="#111722"/>
+  <circle cx="390" cy="372" r="38" fill="#f4d3bd"/>
+  <path d="M335 520c10-80 50-120 95-120s83 40 95 120z" fill="#f6f1e7"/>
+  <circle cx="520" cy="382" r="34" fill="#f0c8a5"/>
+  <path d="M480 520c12-70 46-106 86-106s72 36 84 106z" fill="#b75c4a"/>
+</svg>

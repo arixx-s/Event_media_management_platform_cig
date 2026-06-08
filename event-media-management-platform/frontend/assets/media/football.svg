@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Football sports event photo">
+  <rect width="900" height="620" fill="#b9d5e6"/>
+  <rect y="390" width="900" height="230" fill="#4e7c59"/>
+  <path d="M0 485h900" stroke="#f6f1e7" stroke-width="8"/>
+  <rect x="620" y="250" width="190" height="140" fill="none" stroke="#f6f1e7" stroke-width="10"/>
+  <circle cx="310" cy="330" r="34" fill="#f2c6a0"/>
+  <path d="M270 506c20-94 38-140 84-140s70 46 88 140z" fill="#315b7d"/>
+  <path d="m360 485 92 50" stroke="#25313d" stroke-width="18" stroke-linecap="round"/>
+  <path d="m310 490-60 58" stroke="#25313d" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="560" cy="500" r="30" fill="#f6f1e7"/>
+  <path d="m545 480 35 16-12 35h-36l-12-35z" fill="#25313d"/>
+</svg>

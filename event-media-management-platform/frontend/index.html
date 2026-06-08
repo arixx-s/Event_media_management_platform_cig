@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ClubFrame | Event Media Management</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <div>
+        <p class="eyebrow">ClubFrame</p>
+        <h1>Event & media workspace</h1>
+      </div>
+      <label class="user-picker">
+        <span>Using as</span>
+        <select id="userSelect"></select>
+      </label>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Events</h2>
+            <select id="sortEvents">
+              <option value="date">Date</option>
+              <option value="name">Name</option>
+              <option value="category">Category</option>
+            </select>
+          </div>
+          <div id="eventList" class="event-list"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Create event</h2>
+          <form id="eventForm" class="stack">
+            <input name="name" placeholder="Event name" required />
+            <input name="date" type="date" required />
+            <input name="category" placeholder="Category" required />
+            <textarea name="description" placeholder="Description" required></textarea>
+            <select name="visibility">
+              <option>Public</option>
+              <option>Private</option>
+            </select>
+            <button type="submit">Create event</button>
+          </form>
+        </section>
+      </aside>
+
+      <section class="content">
+        <div class="toolbar">
+          <input id="searchInput" placeholder="Search by event, tags, date, uploader" />
+          <button id="faceSearchButton" type="button">Find my photos</button>
+        </div>
+
+        <section class="upload-zone" id="dropZone">
+          <div>
+            <h2>Upload media</h2>
+            <p>Drag files here or choose photos/videos. Smart tags are generated on upload.</p>
+          </div>
+          <form id="uploadForm" class="upload-form">
+            <select name="eventId" id="uploadEventSelect"></select>
+            <select name="visibility">
+              <option>Public</option>
+              <option>Private</option>
+            </select>
+            <input name="mediaFiles" id="mediaFiles" type="file" multiple accept="image/*,video/*" />
+            <button type="submit">Upload selected</button>
+          </form>
+          <div id="previewList" class="preview-list"></div>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <h2>Media gallery</h2>
+            <span id="resultCount"></span>
+          </div>
+          <div id="gallery" class="gallery"></div>
+        </section>
+      </section>
+
+      <aside class="right-rail">
+        <section class="panel">
+          <h2>Notifications</h2>
+          <div id="notifications" class="notifications"></div>
+        </section>
+        <section class="panel">
+          <h2>Personalized matches</h2>
+          <p class="small-text">Uses tagged users and reference selfie signature in this demo.</p>
+          <div id="faceMatches" class="mini-gallery"></div>
+        </section>
+      </aside>
+    </main>
+
+    <dialog id="commentDialog">
+      <form method="dialog" class="stack">
+        <h2>Add comment</h2>
+        <textarea id="commentText" placeholder="Write a comment"></textarea>
+        <menu>
+          <button value="cancel">Cancel</button>
+          <button id="saveComment" value="default">Save</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

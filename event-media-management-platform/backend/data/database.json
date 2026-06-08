@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Aarav Sharma",
+      "email": "admin@campusclub.test",
+      "role": "Admin",
+      "avatarColor": "#315b7d"
+    },
+    {
+      "id": "user-photo",
+      "name": "Mira Kapoor",
+      "email": "mira@campusclub.test",
+      "role": "Photographer",
+      "avatarColor": "#b75c4a"
+    },
+    {
+      "id": "user-member",
+      "name": "Kabir Mehta",
+      "email": "kabir@campusclub.test",
+      "role": "Club Member",
+      "avatarColor": "#4e7c59"
+    },
+    {
+      "id": "user-viewer",
+      "name": "Riya Sen",
+      "email": "riya@example.test",
+      "role": "Viewer",
+      "avatarColor": "#6f5e9c"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-hill-trip",
+      "name": "Himalayan Photography Trip",
+      "date": "2026-01-18",
+      "category": "Trip",
+      "description": "A weekend photo walk across mountain trails, sunrise viewpoints, and campsite sessions.",
+      "visibility": "Public",
+      "createdBy": "user-admin"
+    },
+    {
+      "id": "event-cultural-night",
+      "name": "Cultural Night 2026",
+      "date": "2026-02-07",
+      "category": "Cultural Fest",
+      "description": "Stage performances, dance teams, backstage portraits, and audience highlights.",
+      "visibility": "Private",
+      "createdBy": "user-admin"
+    },
+    {
+      "id": "event-sports-day",
+      "name": "Inter Club Sports Day",
+      "date": "2026-03-11",
+      "category": "Competition",
+      "description": "Action shots from football, basketball, relay races, and award ceremonies.",
+      "visibility": "Public",
+      "createdBy": "user-photo"
+    }
+  ],
+  "media": [
+    {
+      "id": "media-mountain",
+      "eventId": "event-hill-trip",
+      "uploadedBy": "user-photo",
+      "title": "Sunrise at Base Camp",
+      "type": "image",
+      "url": "/assets/media/mountain.svg",
+      "visibility": "Public",
+      "tags": ["mountains", "sunrise", "trip", "crowd"],
+      "uploadedAt": "2026-01-18T06:40:00.000Z",
+      "likedBy": ["user-member"],
+      "favouritedBy": ["user-member"],
+      "comments": [
+        {
+          "id": "comment-1",
+          "userId": "user-member",
+          "text": "This one belongs on the club poster.",
+          "createdAt": "2026-01-18T10:10:00.000Z"
+        }
+      ],
+      "taggedUsers": ["user-member"]
+    },
+    {
+      "id": "media-stage",
+      "eventId": "event-cultural-night",
+      "uploadedBy": "user-photo",
+      "title": "Finale Performance",
+      "type": "image",
+      "url": "/assets/media/stage.svg",
+      "visibility": "Private",
+      "tags": ["stage", "dance", "lights", "cultural"],
+      "uploadedAt": "2026-02-07T20:25:00.000Z",
+      "likedBy": ["user-admin", "user-member"],
+      "favouritedBy": [],
+      "comments": [],
+      "taggedUsers": ["user-admin"]
+    },
+    {
+      "id": "media-football",
+      "eventId": "event-sports-day",
+      "uploadedBy": "user-photo",
+      "title": "Winning Goal",
+      "type": "image",
+      "url": "/assets/media/football.svg",
+      "visibility": "Public",
+      "tags": ["sports", "football", "action", "competition"],
+      "uploadedAt": "2026-03-11T16:05:00.000Z",
+      "likedBy": [],
+      "favouritedBy": ["user-admin"],
+      "comments": [],
+      "taggedUsers": []
+    }
+  ],
+  "notifications": [
+    {
+      "id": "note-1",
+      "userId": "user-photo",
+      "message": "Kabir liked your photo Sunrise at Base Camp",
+      "createdAt": "2026-01-18T10:11:00.000Z",
+      "read": false
+    }
+  ]
+}

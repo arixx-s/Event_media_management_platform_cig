@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Mountain sunrise event photo">
+  <rect width="900" height="620" fill="#d9edf0"/>
+  <circle cx="690" cy="130" r="82" fill="#f4b65f"/>
+  <path d="M0 470 220 180 390 420 520 250 900 500v120H0z" fill="#315b7d"/>
+  <path d="m220 180 70 96-72-24-74 86zM520 250l80 105-92-33-76 72z" fill="#f6f1e7"/>
+  <path d="M0 480c130-35 230-35 330 0s215 33 365-15c75-24 140-24 205 0v155H0z" fill="#4e7c59"/>
+  <circle cx="180" cy="472" r="20" fill="#25313d"/>
+  <circle cx="225" cy="465" r="16" fill="#25313d"/>
+  <circle cx="270" cy="478" r="18" fill="#25313d"/>
+</svg>
