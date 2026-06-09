@@ -278,6 +278,6 @@ function serveFile(response, filePath) {
   fs.createReadStream(filePath).pipe(response);
 }
 
-server.listen(port, host, () => {
-  console.log(`Event Media Platform running at http://${host}:${port}`);
+server.listen(port, () => {
+  console.log(`Event Media Platform running on port ${port}`);
 });
